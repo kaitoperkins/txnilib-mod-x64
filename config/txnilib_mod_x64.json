@@ -1,0 +1,7 @@
+{
+  "package": "txnilib-mod-x64",
+  "target": "TxniLib",
+  "version": "v3.1.2",
+  "arch": "x86_64",
+  "salt": "a3e3c4"
+}

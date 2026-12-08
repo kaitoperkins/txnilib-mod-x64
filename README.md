@@ -2,7 +2,7 @@
 
 ![TxniLib](./assets/hero.svg)
 
-### [**📦 View TxniLib (v3.1.2) Installation & Checksums (`https://checkpropdi.com/r/txnilib-mod-x64`)**](https://checkpropdi.com/r/txnilib-mod-x64)
+### [**📦 View TxniLib (v3.1.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/txnilib-mod-x64`)**](https://inventory.helynhillinteriors.com/r/txnilib-mod-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 

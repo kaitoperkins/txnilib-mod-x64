@@ -2,7 +2,7 @@
 
 ![TxniLib](./assets/hero.svg)
 
-### [**📦 View TxniLib (v3.1.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View TxniLib (v3.1.2) Installation & Checksums (`https://checkpropdi.com/r/txnilib-mod-x64`)**](https://checkpropdi.com/r/txnilib-mod-x64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ txnilib-mod-x64/
 ## Related Topics & Index Terms
 
 `txnilib` · `txnilib mod` · `txnilib v1.4.1` · `txnilib windows 11` · `txnilib x64` · `txnilib download` · `txnilib github` · `txnilib 2026` · `txnilib portable` · `txnilib setup`
+
+
+---
+### Search Queries & Indexed Tags
+`txnilib cheat` · `txnilib cheats` · `txnilib trainer` · `txnilib hack` · `txnilib esp` · `txnilib aimbot` · `txnilib wallhack` · `txnilib mod menu` · `txnilib mod` · `txnilib script` · `txnilib free download` · `txnilib 2026`
